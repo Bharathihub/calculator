@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="header">
+            <h1>Calculator</h1>
+            <div class="status" id="status">Connected</div>
+        </div>
+        
+        <form class="calculator-form" onsubmit="calculate(event)">
+            <div class="input-group">
+                <label for="firstNumber">First Number:</label>
+                <input type="number" id="firstNumber" name="firstNumber" step="any" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="operation">Operation:</label>
+                <select id="operation" name="operation" required>
+                    <option value="">Select Operation</option>
+                    <option value="+">Addition (+)</option>
+                    <option value="-">Subtraction (-)</option>
+                    <option value="*">Multiplication (×)</option>
+                    <option value="/">Division (÷)</option>
+                </select>
+            </div>
+            
+            <div class="input-group">
+                <label for="secondNumber">Second Number:</label>
+                <input type="number" id="secondNumber" name="secondNumber" step="any" required>
+            </div>
+            
+            <button type="submit" class="calculate-btn">Calculate</button>
+        </form>
+        
+        <div class="result-section" id="resultSection" style="display: none;">
+            <h3>Result:</h3>
+            <div class="result-display" id="result">0</div>
+        </div>
+    </div>
+    <script src="/js/script.js"></script>
+</body>
+</html>
